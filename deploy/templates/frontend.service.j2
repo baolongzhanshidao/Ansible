@@ -1,0 +1,15 @@
+[Unit]
+Description=Frontend Service
+After=network.target
+
+[Service]
+User={{ ansible_user_id }}
+WorkingDirectory={{ frontend_dir }}
+ExecStart=/usr/bin/npm start
+Restart=always
+RestartSec=5
+Environment=NODE_ENV=production
+Environment=PATH=/usr/bin:/usr/local/bin
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,13 @@
+project_dir: "/opt/apps"
+frontend_dir: "{{ project_dir }}/frontend"
+backend_dir: "{{ project_dir }}/backend"
+
+# 仓库地址
+frontend_repo: "https://github.com/baolongzhanshidao/Next.js+python.git"
+backend_repo: "https://github.com/baolongzhanshidao/python.git"
+
+# 服务配置
+backend_port: 8000
+frontend_port: 3000
+nginx_port: 80
+server_name: "localhost"
